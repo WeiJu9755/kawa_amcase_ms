@@ -397,7 +397,7 @@ $objPHPExcel->getActiveSheet()->setTitle("荒川_每月用電總量分析表_".$
 $objPHPExcel->setActiveSheetIndex(0);
 
 
-$xlsx_filename = "荒川_總電表每月用電總量分析表_".$choice_date.".xls";
+$xlsx_filename = "荒川_總電表每15分鐘平均需量記錄_".$choice_date.".xls";
 
 // Redirect output to a client’s web browser (Excel5)
 header('Content-Type: application/vnd.ms-excel');
